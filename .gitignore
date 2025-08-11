@@ -19,7 +19,6 @@ yarn-error.log*
 .pnpm-debug.log*
 
 # Environment files
-.env*
 Frontend/.env*
 Backend/.env*
 
@@ -39,7 +38,6 @@ Backend/database/*.db
 
 # IDE and OS files
 .DS_Store
-.vscode/
 *.swp
 *.swo
 
@@ -48,6 +46,6 @@ progress.md
 
 node_modules
 .next
-.env.local
 .DS_Store
 *.log
+config.bat
